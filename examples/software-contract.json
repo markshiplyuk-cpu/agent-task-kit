@@ -1,0 +1,53 @@
+{
+  "project": "Small CLI improvement",
+  "goal": "Add a documented command with predictable error handling.",
+  "worker": "developer",
+  "reviewer": "qa",
+  "constraints": [
+    "No unrelated refactoring.",
+    "No secret data in source.",
+    "Do not remove failing tests."
+  ],
+  "stages": [
+    {
+      "id": "spec",
+      "objective": "Define expected input, output and edge cases.",
+      "depends_on": [],
+      "artifacts": [
+        "work/spec.md"
+      ],
+      "checks": [
+        "Acceptance cases are explicit"
+      ]
+    },
+    {
+      "id": "implementation",
+      "objective": "Implement and test the command.",
+      "depends_on": [
+        "spec"
+      ],
+      "artifacts": [
+        "work/change-summary.md",
+        "work/test-report.txt"
+      ],
+      "checks": [
+        "Main and failure scenarios pass",
+        "No tests were disabled"
+      ]
+    },
+    {
+      "id": "release",
+      "objective": "Verify the user-facing entry point in a clean environment.",
+      "depends_on": [
+        "implementation"
+      ],
+      "artifacts": [
+        "work/release-report.md"
+      ],
+      "checks": [
+        "Manual smoke test performed",
+        "Known limitations are documented"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "project": "Technical video production",
+  "goal": "Produce an original explanatory animation using source evidence and approved style references.",
+  "worker": "media-worker",
+  "reviewer": "independent-reviewer",
+  "constraints": [
+    "Keep original files unchanged.",
+    "Document source and licensing of every asset.",
+    "Do not claim technical accuracy without a verified source.",
+    "No paid services or publication without authorization."
+  ],
+  "stages": [
+    {
+      "id": "brief",
+      "objective": "Review source material and reference clips; record the timeline and storyboard.",
+      "depends_on": [],
+      "artifacts": [
+        "work/brief.md",
+        "work/storyboard.csv"
+      ],
+      "checks": [
+        "All requirements mapped to shots",
+        "Reference transitions have timecodes",
+        "Unverified source claims are identified"
+      ]
+    },
+    {
+      "id": "pilot",
+      "objective": "Create and review a small motion test before full production.",
+      "depends_on": [
+        "brief"
+      ],
+      "artifacts": [
+        "work/pilot.mp4",
+        "work/pilot-review.md"
+      ],
+      "checks": [
+        "Motion test plays without errors",
+        "Geometry and visual style match approved requirements",
+        "Reviewer inspected actual frames"
+      ]
+    },
+    {
+      "id": "final",
+      "objective": "Deliver the complete original video without overwriting source files.",
+      "depends_on": [
+        "pilot"
+      ],
+      "artifacts": [
+        "work/final.mp4",
+        "work/qa.md"
+      ],
+      "checks": [
+        "All storyboard scenes included",
+        "Full decode passed",
+        "Final visual and audio checks recorded"
+      ]
+    }
+  ]
+}

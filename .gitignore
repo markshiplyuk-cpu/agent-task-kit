@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.agent-task-state.json
+work/
+review.json
+.env
+*.mp4
+*.wav
+*.blend
+
